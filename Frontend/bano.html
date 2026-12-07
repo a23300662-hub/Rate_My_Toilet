@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/principal.css">
+    <link rel="icon" type="image/jpeg" href="CSS/logo_rec.jpeg">
+    <title>Rate My Toilet 🚽</title>
+</head>
+
+<body>
+    <header class="topbar">
+        <h1><a href="principal.html">Rate My Toilet</a> <img src="CSS/logo_rec.jpeg" alt=""></h1>
+        <nav>
+            <a href="Terminos_y_condiciones.html">Términos y condiciones</a>
+            <a class="volver" href="principal.html">← Volver al mapa</a>
+            <span id="usuario">Usuario</span>
+            <img class="avatar" src="CSS/avatar.svg" alt="Perfil">
+            <form method="post" action="/logout"><button class="salir" type="submit">Salir</button></form>
+        </nav>
+    </header>
+
+    <main class="detalle">
+        <section class="foto">
+            <img id="imagen" src="CSS/paisaje.svg" alt="">
+            <p><strong>Descripción:</strong></p>
+            <p id="descripcion"></p>
+        </section>
+
+        <section class="info">
+            <h2 id="nombre-bano">Cargando...</h2>
+            <span class="calif" id="promedio"></span>
+            <div id="resenas"></div>
+        </section>
+
+        <section class="lado">
+            <a class="btn-azul" id="btn-resena" href="nueva-resena.html">Agregar reseña</a>
+        </section>
+    </main>
+
+    <script src="JS/comun.js"></script>
+    <script src="JS/bano.js"></script>
+</body>
+
+</html>

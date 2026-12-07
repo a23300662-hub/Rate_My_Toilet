@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="CSS/principal.css">
+    <link rel="icon" type="image/jpeg" href="CSS/logo_rec.jpeg">
+    <title>Rate My Toilet 🚽</title>
+</head>
+
+<body>
+    <header class="topbar">
+        <h1>Rate My Toilet <img src="CSS/logo_rec.jpeg" alt=""></h1>
+        <nav>
+            <a href="Terminos_y_condiciones.html">Términos y condiciones</a>
+            <span id="usuario">Usuario</span>
+            <img class="avatar" src="CSS/avatar.svg" alt="Perfil">
+            <form method="post" action="/logout"><button class="salir" type="submit">Salir</button></form>
+        </nav>
+    </header>
+
+    <main class="principal">
+        <aside class="lateral">
+            <input class="buscar" id="buscar" type="search" placeholder="Buscar">
+            <details class="filtros">
+                <summary>Filtros</summary>
+                <select id="filtro-calif">
+                    <option value="0">Cualquier calificación</option>
+                    <option value="3">3 ★ o más</option>
+                    <option value="4">4 ★ o más</option>
+                </select>
+            </details>
+
+            <div class="lista" id="lista"></div>
+        </aside>
+
+        <section class="mapa-caja">
+            <div class="chips" id="chips"></div>
+            <div id="mapa"></div>
+
+            <div class="flotantes">
+                <div class="flotante"><span>Agregar baños</span><button id="btn-agregar" type="button">+</button></div>
+                <div class="flotante"><span>Reportar problemas</span><button id="btn-reportar" type="button">⚠</button></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="JS/comun.js"></script>
+    <script src="JS/principal.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/principal.css">
+    <link rel="icon" type="image/jpeg" href="CSS/logo_rec.jpeg">
+    <title>Rate My Toilet 🚽</title>
+</head>
+
+<body>
+    <header class="topbar">
+        <h1><a href="principal.html">Rate My Toilet</a> <img src="CSS/logo_rec.jpeg" alt=""></h1>
+        <nav>
+            <a href="Terminos_y_condiciones.html">Términos y condiciones</a>
+            <a class="volver" href="principal.html">← Volver al mapa</a>
+            <span id="usuario">Usuario</span>
+            <img class="avatar" src="CSS/avatar.svg" alt="Perfil">
+            <form method="post" action="/logout"><button class="salir" type="submit">Salir</button></form>
+        </nav>
+    </header>
+
+    <main>
+        <form class="formulario" id="form-resena" method="post" action="/api/resenas">
+            <div class="izq">
+                <div class="perfil">
+                    <img class="avatar grande" src="CSS/avatar.svg" alt="">
+                    <h2 id="nombre-usuario">Usuario</h2>
+                </div>
+
+                <div class="estrellas" id="estrellas">
+                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                </div>
+                <input type="hidden" name="calificacion" id="calificacion">
+                <input type="hidden" name="bano_id" id="bano_id">
+
+                <button type="button" class="btn-gris ancho" id="btn-fotos">📷 Agregar fotos y/o categorías</button>
+
+                <p class="error-form" id="error-form"></p>
+
+                <div class="botones">
+                    <button type="submit" class="btn-gris">Publicar</button>
+                    <button type="button" class="btn-gris" id="btn-cancelar">Cancelar</button>
+                </div>
+            </div>
+
+            <textarea name="resena" placeholder="Escribe aquí tu reseña"></textarea>
+        </form>
+    </main>
+
+    <script src="JS/comun.js"></script>
+    <script src="JS/resena.js"></script>
+</body>
+
+</html>

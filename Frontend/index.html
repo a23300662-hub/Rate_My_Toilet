@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="icon" type="image/jpeg" href="CSS/logo_rec.jpeg">
+    <title>Rate My Toilet 🚽</title>
+</head>
+
+<body>
+    <header class="encabezado">
+        <img src="CSS/logo.jpeg" alt="Rate My Toilet" class="logo">
+        <button class="inisesion" id="sesion">Iniciar sesión</button>
+    </header>
+
+    <main>
+        <form class="registro" method="post" action="/registro">
+            <h1>Regístrate ahora</h1>
+
+            <div class="campo">
+                <label for="nombre">Nombre de Usuario</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+
+            <div class="campo">
+                <label for="password">Contraseña</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <p class="mensaje" id="mensaje"></p>
+
+            <button type="submit" class="btn-registrar">Registrarse</button>
+        </form>
+
+        <p class="terminos">
+            Conoce nuestros <a href="Terminos_y_condiciones.html">términos y condiciones</a>
+        </p>
+    </main>
+    <script src="JS/script_TyC.js"></script>
+</body>
+
+</html>
